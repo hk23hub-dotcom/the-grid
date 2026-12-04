@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="1350" viewBox="0 0 900 1350" font-family="Helvetica, Arial, sans-serif">
+<defs>
+  <g id="charge"><circle cx="0" cy="-11" r="6.5"/><circle cx="-7.5" cy="-2" r="6.5"/><circle cx="7.5" cy="-2" r="6.5"/><path d="M-3.5,2 L3.5,2 L1.2,32 L-1.2,32 Z"/></g>
+  <path id="crescent" d="M-19,-7 A19,19 0 0 0 19,-7 A32,32 0 0 1 -19,-7 Z"/>
+  <clipPath id="shieldClip"><path d="M10,10 H190 V120 Q190,190 100,225 Q10,190 10,120 Z"/></clipPath>
+  <symbol id="crest" viewBox="0 0 200 235">
+    <path d="M10,10 H190 V120 Q190,190 100,225 Q10,190 10,120 Z" fill="#f4f4f2"/>
+    <g clip-path="url(#shieldClip)">
+      <rect x="10" y="10" width="180" height="72" fill="#1c2a52"/>
+      <rect x="10" y="132" width="180" height="110" fill="#1c2a52"/>
+      <g fill="#f4f4f2"><use href="#charge" x="50" y="33"/><use href="#charge" x="100" y="33"/><use href="#charge" x="150" y="33"/>
+        <use href="#charge" x="62" y="157"/><use href="#charge" x="138" y="157"/><use href="#charge" x="100" y="175"/></g>
+      <g fill="#1c2a52"><use href="#crescent" x="50" y="102"/><use href="#crescent" x="100" y="102"/><use href="#crescent" x="150" y="102"/></g>
+    </g>
+    <path d="M10,10 H190 V120 Q190,190 100,225 Q10,190 10,120 Z" fill="none" stroke="#c9ccd3" stroke-width="5"/>
+  </symbol>
+  <pattern id="tartan" width="80" height="80" patternUnits="userSpaceOnUse">
+    <rect width="80" height="80" fill="#9b1c2e"/>
+    <g opacity="0.85"><rect x="0" y="0" width="22" height="80" fill="#2c5a3a"/><rect x="0" y="0" width="80" height="22" fill="#2c5a3a" opacity="0.7"/>
+    <rect x="44" y="0" width="10" height="80" fill="#1f2a4a"/><rect x="0" y="44" width="80" height="10" fill="#1f2a4a" opacity="0.8"/></g>
+    <rect x="32" y="0" width="2.5" height="80" fill="#f2f2f2"/><rect x="0" y="32" width="80" height="2.5" fill="#f2f2f2"/>
+    <rect x="66" y="0" width="2.5" height="80" fill="#e6c23a"/><rect x="0" y="66" width="80" height="2.5" fill="#e6c23a"/>
+  </pattern>
+  <path id="arcText" d="M 660,515 A 92,92 0 0 0 820,515"/>
+</defs>
+<rect width="900" height="1350" fill="#161616"/>
+<text x="450" y="70" text-anchor="middle" fill="#f2f2f2" font-size="34" font-weight="700" letter-spacing="2">COBS GOLF · EL LOOK OFICIAL</text>
+<text x="450" y="105" text-anchor="middle" fill="#9a9a9a" font-size="18">Escudo original. Sin palos, sin pelotas, sin "Growing Together".</text>
+
+<!-- ground -->
+<ellipse cx="450" cy="1222" rx="150" ry="16" fill="#8fb36a"/>
+<!-- arms -->
+<path d="M368,405 L345,600 L362,605 L392,420 Z" fill="#c08f6e"/>
+<path d="M532,405 L555,600 L538,605 L508,420 Z" fill="#c08f6e"/>
+<circle cx="352" cy="612" r="17" fill="#c08f6e"/>
+<circle cx="548" cy="612" r="18" fill="#f4f4f2"/><line x1="530" y1="612" x2="300" y2="612" stroke="none"/>
+<!-- polo sleeves -->
+<path d="M385,345 L330,420 L365,445 L395,400 Z" fill="#f4f4f2"/>
+<path d="M515,345 L570,420 L535,445 L505,400 Z" fill="#f4f4f2"/>
+<!-- neck/head -->
+<rect x="432" y="310" width="36" height="40" fill="#c08f6e"/>
+<circle cx="450" cy="285" r="48" fill="#c08f6e"/>
+<!-- jockey -->
+<path d="M400,280 Q402,222 450,220 Q498,222 500,280 Z" fill="#1c2a52"/>
+<path d="M392,278 L512,278 Q505,292 452,290 Q400,292 392,278 Z" fill="#141e3c"/>
+<circle cx="485" cy="258" r="8" fill="#d9dadc" stroke="#9b1c2e" stroke-width="1.5"/>
+<!-- polo body -->
+<path d="M385,345 L515,345 L520,625 L380,625 Z" fill="#f4f4f2"/>
+<!-- vest -->
+<path d="M388,350 L432,345 L450,410 L468,345 L512,350 L522,628 L378,628 Z" fill="#1c2a52"/>
+<line x1="450" y1="410" x2="450" y2="628" stroke="#3a4a7a" stroke-width="2"/>
+<rect x="446" y="420" width="8" height="18" rx="2" fill="#c9ccd3"/>
+<!-- collar -->
+<path d="M430,335 L450,375 L470,335 L482,348 L450,392 L418,348 Z" fill="#ffffff"/>
+<!-- CREST on vest (wearer's left chest) -->
+<use href="#crest" x="474" y="418" width="32" height="38"/>
+<!-- kilt -->
+<path d="M378,626 L522,626 L540,805 L360,805 Z" fill="url(#tartan)"/>
+<path d="M378,626 L522,626 L540,805 L360,805 Z" fill="none" stroke="#5a0f1a" stroke-width="2"/>
+<g stroke="#000" stroke-opacity="0.18" stroke-width="2"><line x1="400" y1="640" x2="392" y2="805"/><line x1="425" y1="640" x2="420" y2="805"/><line x1="475" y1="640" x2="480" y2="805"/><line x1="500" y1="640" x2="508" y2="805"/></g>
+<line x1="384" y1="640" x2="368" y2="800" stroke="#e6c23a" stroke-width="3" stroke-dasharray="4 4"/>
+<!-- kilt pin -->
+<g stroke="#d9dadc" stroke-width="3" fill="none"><line x1="395" y1="720" x2="395" y2="775"/><line x1="384" y1="740" x2="406" y2="740"/></g>
+<circle cx="395" cy="718" r="4" fill="#d9dadc"/>
+<!-- socks -->
+<rect x="390" y="815" width="52" height="320" rx="4" fill="#f4f4f2"/>
+<rect x="458" y="815" width="52" height="320" rx="4" fill="#f4f4f2"/>
+<rect x="390" y="815" width="52" height="20" fill="#e6e6e6"/><rect x="458" y="815" width="52" height="20" fill="#e6e6e6"/>
+<path d="M396,835 L410,835 L410,870 L403,862 L396,870 Z" fill="#b5202f"/>
+<path d="M490,835 L504,835 L504,870 L497,862 L490,870 Z" fill="#b5202f"/>
+<!-- shoes -->
+<path d="M384,1135 L446,1135 L452,1172 Q452,1185 440,1185 L378,1185 Q368,1185 372,1170 Z" fill="#ffffff"/>
+<path d="M454,1135 L516,1135 L528,1170 Q532,1185 522,1185 L460,1185 Q448,1185 448,1172 Z" fill="#ffffff"/>
+<rect x="368" y="1185" width="86" height="6" fill="#cfcfcf"/><rect x="446" y="1185" width="86" height="6" fill="#cfcfcf"/>
+
+<!-- ZOOM callout: medal-style crest -->
+<line x1="506" y1="436" x2="642" y2="470" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="490" cy="437" r="22" fill="none" stroke="#d9dadc" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="740" cy="470" r="118" fill="#d9dadc"/>
+<circle cx="740" cy="470" r="112" fill="none" stroke="#b5202f" stroke-width="5"/>
+<circle cx="740" cy="470" r="104" fill="#e9e9e7"/>
+<use href="#crest" x="682" y="378" width="116" height="136"/>
+<path d="M658,505 L646,528 L664,530" fill="#141e3c"/><path d="M822,505 L834,528 L816,530" fill="#141e3c"/>
+<use href="#arcText" fill="none" stroke="#1c2a52" stroke-width="24"/>
+<text font-size="10.5" font-weight="700" fill="#f4f4f2" dominant-baseline="central"><textPath href="#arcText" startOffset="50%" text-anchor="middle">CRAIGHOUSE OLD BOYS &amp; GIRLS</textPath></text>
+<text x="740" y="650" text-anchor="middle" fill="#f2f2f2" font-size="20" font-weight="700">Escudo real</text>
+<text x="740" y="675" text-anchor="middle" fill="#9a9a9a" font-size="16">bordado, pecho izquierdo</text>
+<text x="740" y="697" text-anchor="middle" fill="#9a9a9a" font-size="16">sin modificaciones</text>
+
+<!-- labels -->
+<g fill="none" stroke="#777" stroke-width="1.2" stroke-dasharray="5 5">
+  <line x1="300" y1="240" x2="420" y2="250"/>
+  <line x1="300" y1="380" x2="395" y2="390"/>
+  <line x1="300" y1="470" x2="345" y2="430"/>
+  <line x1="300" y1="740" x2="390" y2="745"/>
+  <line x1="300" y1="930" x2="392" y2="930"/>
+  <line x1="300" y1="1170" x2="378" y2="1170"/>
+  <line x1="600" y1="258" x2="493" y2="258"/>
+  <line x1="600" y1="760" x2="530" y2="760"/>
+  
+</g>
+<g fill="#f2f2f2" font-size="21" font-weight="700" text-anchor="end">
+  <text x="292" y="236">Jockey</text><text x="292" y="376">Chaleco</text><text x="292" y="466">Polo</text>
+  <text x="292" y="736">Kilt pin</text><text x="292" y="926">Calcetas</text><text x="292" y="1166">Zapatos</text>
+</g>
+<g fill="#9a9a9a" font-size="16" text-anchor="end">
+  <text x="292" y="258">azul marino</text><text x="292" y="398">azul marino</text><text x="292" y="488">blanco por dentro</text>
+  <text x="292" y="958">a la rodilla, flash rojo</text><text x="292" y="1188">blancos</text>
+</g>
+<g fill="#f2f2f2" font-size="21" font-weight="700"><text x="608" y="254">Marcador</text><text x="608" y="756">Falda</text></g>
+<g fill="#9a9a9a" font-size="16">
+  <text x="608" y="276">medalla Best Seven</text><text x="608" y="296">Player 2012 (ganada)</text>
+  <text x="608" y="778">tu tartán, sin sporran</text>
+  
+</g>
+<text x="450" y="1290" text-anchor="middle" fill="#6f6f6f" font-size="15" font-style="italic">Las medallas no se compran, se ganan.</text>
+</svg>
