@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T17:50:16.269Z",
-  "date": "2026-12-05",
+  "generated": "2026-12-06T17:43:36.998Z",
+  "date": "2026-12-06",
   "worlds": [
     {
       "id": "hk23-universe",
@@ -61,7 +61,9 @@
     "local": 9
   },
   "featured": "chile-goldmine",
-  "commits24h": [],
+  "commits24h": [
+    "4d339b3 oracle: reporte diario 2026-12-05"
+  ],
   "weekCommitCount": 5,
   "actions": [
     "Reactivar 9 mundo(s) sin push en 30d: HK23 UNIVERSE, CHILE GOLDMINE, VICEGOLFER COMMAND CENTER, CRYPTOVICE HONEYSCAM, UNO AL DIA SOPROLE, AFFILIATE GROWTH AGENT, ATLAS X, HK23 VICE OS ECOSYSTEM, HOW TO USE CLAUDE",
@@ -70,6 +72,7 @@
     "Repartir links ?ref= de la semana a los referidos"
   ],
   "reports": [
+    "2026-12-06.md",
     "2026-12-05.md",
     "2026-12-04.md",
     "2026-12-03.md",
@@ -98,7 +101,6 @@
     "2026-11-09.md",
     "2026-11-08.md",
     "2026-11-07.md",
-    "2026-11-06.md",
-    "2026-11-05.md"
+    "2026-11-06.md"
   ]
 }
