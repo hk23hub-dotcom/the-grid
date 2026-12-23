@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T16:32:42.596Z",
-  "date": "2026-12-22",
+  "generated": "2026-12-23T16:23:57.703Z",
+  "date": "2026-12-23",
   "worlds": [
     {
       "id": "hk23-universe",
@@ -62,7 +62,7 @@
   },
   "featured": "chile-goldmine",
   "commits24h": [
-    "84e36ce oracle: reporte diario 2026-12-21"
+    "5593ce8 oracle: reporte diario 2026-12-22"
   ],
   "weekCommitCount": 7,
   "actions": [
@@ -72,6 +72,7 @@
     "Repartir links ?ref= de la semana a los referidos"
   ],
   "reports": [
+    "2026-12-23.md",
     "2026-12-22.md",
     "2026-12-21.md",
     "2026-12-20.md",
@@ -100,7 +101,6 @@
     "2026-11-25.md",
     "2026-11-24.md",
     "2026-11-23.md",
-    "2026-11-22.md",
-    "2026-11-21.md"
+    "2026-11-22.md"
   ]
 }
